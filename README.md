@@ -2,7 +2,7 @@
 
 # Hi, I'm Jesús Andrés Mondragón Tenorio 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=10B981&center=true&vCenter=true&width=640&lines=Software+%26+Applied+AI+Engineer+(Junior+%2F+Trainee);Python+%C2%B7+FastAPI+%C2%B7+TypeScript+%C2%B7+React+%C2%B7+PostgreSQL;Building+open-source+tools+%40+MondraLab&v=1" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=10B981&center=true&vCenter=true&width=820&lines=Software+%26+Applied+AI+Engineer+(Junior+%2F+Trainee);Python+%C2%B7+FastAPI+%C2%B7+TypeScript+%C2%B7+React+%C2%B7+PostgreSQL;Building+open-source+tools+%40+MondraLab&v=1" alt="Typing SVG" />
 
 **Computer Systems Engineering Senior (94/100 GPA)** · **Full-Stack, Backend & Applied AI** · **Mexico (Remote)**
 
